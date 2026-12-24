@@ -1,0 +1,16 @@
+# Корневой репозиторий хранит только сквозные правила и скрипты запуска.
+# Три части продукта — самостоятельные git-репозитории и здесь игнорируются.
+
+# frontend/ — Nuxt 4 (отдельный repo: deluxenew/food)
+frontend/
+
+# backend/ — NestJS 11 API (отдельный repo: deluxenew/food-backend)
+backend/
+
+# app/ — Flutter-клиент (отдельный repo: deluxenew/food-app)
+app/
+
+# Служебные/временные файлы
+*.log
+.DS_Store
+Thumbs.db
