@@ -10,6 +10,9 @@ backend/
 # app/ — Flutter-клиент (отдельный repo: deluxenew/food-app)
 app/
 
+# architecture/ — карта сущностей и связей БД (отдельный repo: deluxenew/food-architecture)
+architecture/
+
 # Служебные/временные файлы
 *.log
 .DS_Store
